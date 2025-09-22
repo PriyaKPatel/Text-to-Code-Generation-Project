@@ -1,0 +1,13 @@
+tensorflow==2.13.0
+transformers==4.34.0
+datasets
+matplotlib
+numpy
+pathlib
+
+# Cloud deployment dependencies
+boto3>=1.26.0  # AWS SDK
+google-cloud-aiplatform>=1.25.0  # Google Cloud AI Platform
+azure-ai-ml>=1.5.0  # Azure ML SDK
+docker>=6.0.0  # For containerization
+requests>=2.28.0  # HTTP requests for API calls
